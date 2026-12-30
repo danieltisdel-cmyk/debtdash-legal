@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — DebtDash</title>
+<title>Privacy Policy — Debt Hub</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0d1b2a; color: #e8edf2; min-height: 100vh; }
@@ -28,73 +28,47 @@
 <header>
   <div class="logo">💳</div>
   <h1>Privacy Policy</h1>
-  <p>DebtDash — Effective Date: August 2026</p>
+  <p>Debt Hub — Updated: December 29, 2026</p>
 </header>
 <main>
 
 <div class="highlight">
-  <p>🔒 The short version: DebtDash does not collect, store, or transmit any personal data. Everything stays on your device. No accounts. No servers. No data sold.</p>
+  <p>🔒 The short version: By default, all debt data stays locally on your iPhone. If you opt in to Household Sync, your debt entries are stored in private cloud storage on Vercel tied only to a random Household ID and secret — never your name, email, or bank login. We never sell your data or use ad trackers.</p>
 </div>
 
-<h2>1. Information We Do Not Collect</h2>
-<p>DebtDash is designed with privacy as a core principle. We do not collect:</p>
+<h2>1. Local-First Storage</h2>
+<p>By default, every debt account, balance, APR, payment log, and setting you enter into Debt Hub is stored exclusively on your device. You can use Debt Hub without ever creating an account or connecting to our sync server.</p>
+
+<h2>2. Optional Household Sync</h2>
+<p>If you choose to enable <strong>Household Sync</strong> to share your debt plan across two devices (such as with a spouse or partner), Debt Hub transmits and stores the following data on our sync servers hosted by <strong>Vercel</strong> (private Vercel Blob storage):</p>
 <ul>
-  <li>Your name, email address, or any personal identifiers</li>
-  <li>Financial account numbers, bank credentials, or credit card numbers</li>
-  <li>Your actual debt balances or financial data (stored locally on your device only)</li>
-  <li>Location data</li>
-  <li>Device identifiers for advertising or tracking purposes</li>
-  <li>Usage analytics or behavioral data</li>
+  <li>Debt account entries you create or import (account nickname, institution name, account type, balance, APR, minimum payment, due date, payment history, notes, and whether an account is Tracked or Other)</li>
+  <li>A randomly generated <strong>Household ID</strong> (e.g., <code>DH-XXXX-XXXX</code>) and a cryptographic hash of your random <strong>Household Secret</strong></li>
+</ul>
+<p>Household Sync does <strong>not</strong> collect your name, email address, phone number, Apple ID, bank credentials, or full account numbers. Access to a household's synced record requires the Household ID and 32-byte Household Secret stored in your device's Keychain. Synced data is used solely to synchronize your devices and is never sold, rented, or shared with advertisers or data brokers.</p>
+
+<h2>3. How to Delete Your Data</h2>
+<ul>
+  <li><strong>Delete Synced Server Data:</strong> Inside the app, open <strong>Household Sync → Delete Server Data</strong> and confirm. This permanently deletes your household's synced record from our Vercel storage immediately while leaving your local on-device copy intact.</li>
+  <li><strong>Delete Local Device Data:</strong> Delete individual accounts inside the app, or uninstall Debt Hub from your iPhone.</li>
 </ul>
 
-<h2>2. Data Storage</h2>
-<p>All data you enter into DebtDash — including account names, balances, APRs, payment history, and settings — is stored exclusively on your device using local storage. This data is never transmitted to our servers or any third party.</p>
-<p>If you use the optional Household Sharing feature, you manually export a file and share it directly with another person of your choosing. We never see or intercept this file.</p>
+<h2>4. Camera and Photo Library</h2>
+<p>Debt Hub requests camera or photo library access only when you scan a statement or scan a Household Sync QR code. Statement images and QR frames are processed on-device and are never uploaded to our servers.</p>
 
-<h2>3. Camera and Photo Library</h2>
-<p>DebtDash requests access to your camera and photo library only when you use the "Scan Statement" feature to add an account. When you take or select a photo:</p>
-<ul>
-  <li>The image is processed entirely on your device using Apple's Vision framework</li>
-  <li>No image data is uploaded to any server</li>
-  <li>Photos are not stored by the app after the scan is complete</li>
-  <li>You can use DebtDash without ever granting camera or photo access</li>
-</ul>
+<h2>5. Notifications</h2>
+<p>Payment reminders are local notifications scheduled on your device. No push notification server receives your debt data.</p>
 
-<h2>4. Notifications</h2>
-<p>DebtDash uses local notifications (scheduled on your device) to remind you of upcoming payment due dates. These notifications:</p>
-<ul>
-  <li>Are generated and scheduled entirely on your device</li>
-  <li>Do not require a network connection</li>
-  <li>Do not involve any server-side push notification infrastructure</li>
-  <li>Can be disabled at any time in the app or iOS Settings</li>
-</ul>
+<h2>6. In-App Purchases</h2>
+<p>Optional Debt Hub Premium subscriptions ($4.99/month or $39.99/year) are processed exclusively by Apple through the App Store. We do not receive your payment details or Apple ID. See <a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a>.</p>
 
-<h2>5. In-App Purchases</h2>
-<p>DebtDash offers optional premium features through Apple's App Store in-app purchase system. All purchase transactions are processed exclusively by Apple. We receive only a confirmation that a purchase was made — we do not receive your payment information, Apple ID, or any financial data from Apple related to the transaction.</p>
-<p>For Apple's privacy practices regarding purchases, see <a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a>.</p>
+<h2>7. Third-Party Services &amp; Tracking</h2>
+<p>Debt Hub does not use third-party advertising SDKs, behavioral analytics, or cross-app tracking. Our only infrastructure provider for optional Household Sync is Vercel (serverless API and private Blob storage).</p>
 
-<h2>6. Third-Party Services</h2>
-<p>DebtDash does not integrate with any third-party analytics, advertising, or data brokers. We do not use:</p>
-<ul>
-  <li>Google Analytics, Firebase Analytics, or similar tools</li>
-  <li>Facebook SDK or social media SDKs</li>
-  <li>Plaid or any bank-linking service</li>
-  <li>Crash reporting services that transmit device data</li>
-</ul>
-
-<h2>7. Children's Privacy</h2>
-<p>DebtDash does not knowingly collect any information from children under 13. The app does not collect any personal information from any user regardless of age.</p>
-
-<h2>8. Changes to This Policy</h2>
-<p>If we update this privacy policy, we will update the effective date above and post the new policy at this URL. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
-
-<h2>9. Contact Us</h2>
-<p>Questions about this privacy policy? Contact us at:<br>
-<a href="mailto:privacy@debtdash.app">privacy@debtdash.app</a></p>
+<h2>8. Contact</h2>
+<p>Questions or deletion requests: <a href="mailto:support@debtdash.app">support@debtdash.app</a></p>
 
 </main>
-<footer>
-  <p>© 2026 DebtDash. All rights reserved. &nbsp;·&nbsp; <a href="terms.html">Terms of Use</a></p>
-</footer>
+<footer>Debt Hub &copy; 2026</footer>
 </body>
 </html>
