@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Information Security Policy — Debt Hub</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0d1b2a; color: #e8edf2; min-height: 100vh; }
+  header { background: linear-gradient(135deg, #0d1b2a, #1a2a4a); padding: 48px 24px 36px; text-align: center; border-bottom: 1px solid rgba(0,212,170,0.2); }
+  header .logo { font-size: 48px; margin-bottom: 12px; }
+  header h1 { font-size: 28px; font-weight: 700; color: #00d4aa; }
+  header p { color: #8899aa; margin-top: 6px; font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+  h2 { font-size: 20px; font-weight: 700; color: #00d4aa; margin: 40px 0 12px; }
+  h2:first-child { margin-top: 0; }
+  p { line-height: 1.7; color: #c8d4df; margin-bottom: 14px; font-size: 15px; }
+  ul { padding-left: 20px; margin-bottom: 14px; }
+  li { line-height: 1.7; color: #c8d4df; font-size: 15px; margin-bottom: 6px; }
+  .highlight { background: rgba(0,212,170,0.08); border-left: 3px solid #00d4aa; padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; }
+  .highlight p { margin: 0; color: #e8edf2; font-weight: 500; }
+  a { color: #00d4aa; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { text-align: center; padding: 24px; color: #556677; font-size: 13px; border-top: 1px solid rgba(255,255,255,0.06); }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🔒</div>
+  <h1>Information Security Policy</h1>
+  <p>DBT Services LLC · Debt Hub · Effective December 30, 2026 · Reviewed at least annually</p>
+</header>
+<main>
+<h2>1. Purpose and scope</h2>
+<p>This policy describes how DBT Services LLC ("we") protects the systems and data behind the Debt Hub iPhone app, web app, and sync server, including any financial data received from Plaid. It applies to everyone with access to production systems or customer data. Today that is the owner only; any future staff or contractor must read and follow this policy before receiving access.</p>
+<h2>2. Responsibility</h2>
+<p>Daniel Tisdel, Owner, is responsible for information security. Contact: daniel.tisdel@gmail.com or support@debtdash.app.</p>
+<h2>3. Access control</h2>
+<ul>
+<li>Least privilege: access to production systems (Vercel, GitHub, Apple App Store Connect, Plaid dashboard) is limited to people who need it, currently the owner only.</li>
+<li>Multi-factor authentication is required on every account that can reach production systems or customer data.</li>
+<li>Access is removed immediately when no longer needed, and reviewed at least quarterly.</li>
+<li>API keys and secrets are stored only in encrypted environment settings, never in source code, and are rotated if exposure is suspected.</li>
+</ul>
+<h2>4. Data protection</h2>
+<ul>
+<li>All data in transit uses TLS (HTTPS).</li>
+<li>Data is stored with our hosting provider (Vercel), which encrypts data at rest, including backups. Plaid access tokens are additionally encrypted with AES-256 by our server before storage and are never sent to the app or web browser.</li>
+<li>We collect only what the app needs to show users their own debts. We do not sell data or use it for advertising or lending decisions.</li>
+<li>Users give consent through Plaid Link before any account is connected, can unlink accounts at any time, and can delete their household's server data from inside the app. Deleting a household also removes its Plaid connections.</li>
+</ul>
+<h2>5. Vulnerability and change management</h2>
+<ul>
+<li>Source code is kept in private GitHub repositories with automated dependency vulnerability alerts and security updates enabled.</li>
+<li>Security updates for dependencies and platforms are applied promptly, with critical issues prioritized.</li>
+<li>Changes are made through reviewed pull requests, tested in a separate preview environment, and deployed to production only after testing.</li>
+<li>Production infrastructure is managed by our cloud provider, which handles operating system and network patching.</li>
+</ul>
+<h2>6. Incident response</h2>
+<p>If a security incident is suspected, we will contain it (for example by rotating keys and revoking Plaid access tokens), investigate, notify affected users and partners such as Plaid without undue delay and as required by law, and record what happened and what was changed to prevent it recurring.</p>
+<h2>7. Review</h2>
+<p>This policy is reviewed at least once a year and whenever our systems change significantly.</p>
+</main>
+<footer>© 2026 DBT Services LLC</footer>
+</body>
+</html>
